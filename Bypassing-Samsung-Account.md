@@ -1,5 +1,3 @@
-# Bypassing Samsung Account
-
 1. Reboot the device to get back to the language selection screen.
 2. Hold two fingers on the screen until you get to the tutorial.
 3. Click exit to select it, then double click to exit the tutorial.
