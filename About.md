@@ -1,5 +1,3 @@
-# About
-
 All of the resources aren't original (except this file).
 
 Odin (at the bottom of first post): https://forum.xda-developers.com/t/guide-how-to-restore-stock-firmware-images-in-all-tab-4-series-7-0-8-0-10-1.2979006/
