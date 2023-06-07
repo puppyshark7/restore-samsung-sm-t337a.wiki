@@ -1,0 +1,1 @@
+All contributions are accepted if you find another way of making it work. Please make a pull request and I will review it.
